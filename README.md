@@ -8,6 +8,7 @@ A collection of TryHackMe room walkthroughs — reconnaissance, exploitation, an
 |------|--------|--------|---------|
 | Include | Prototype Pollution, SSRF, LFI, Log Poisoning | ✅ Completed | [rooms/Include](rooms/Include/README.md) |
 | El Bandito | WebSocket Smuggling, SSRF, HTTP/2 Desync, Session Hijacking | ✅ Completed | [rooms/ElBandito](rooms/ElBandito/README.md) |
+| FrankesQwen Lab | LLM Security, Local Inference, Refusal Bypass | ✅ Completed | [rooms/FrankesQwen](rooms/FrankesQwen/README.md) |
 
 ## Structure
 
