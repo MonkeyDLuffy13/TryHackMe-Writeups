@@ -1,0 +1,23 @@
+# TryHackMe Writeups
+
+A collection of TryHackMe room walkthroughs — reconnaissance, exploitation, and privilege escalation steps documented room by room.
+
+## Rooms
+
+| Room | Topics | Status | Writeup |
+|------|--------|--------|---------|
+| Include | Prototype Pollution, SSRF, LFI, Log Poisoning | ✅ Completed | [rooms/Include](rooms/Include/README.md) |
+
+## Structure
+
+```
+TryHackMe-Writeups/
+├── README.md
+└── rooms/
+    └── <RoomName>/
+        └── README.md
+```
+
+## Disclaimer
+
+All rooms were solved on the TryHackMe learning platform in authorized lab environments. For educational purposes only.
