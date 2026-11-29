@@ -7,6 +7,7 @@ A collection of TryHackMe room walkthroughs — reconnaissance, exploitation, an
 | Room | Topics | Status | Writeup |
 |------|--------|--------|---------|
 | Include | Prototype Pollution, SSRF, LFI, Log Poisoning | ✅ Completed | [rooms/Include](rooms/Include/README.md) |
+| El Bandito | WebSocket Smuggling, SSRF, HTTP/2 Desync, Session Hijacking | ✅ Completed | [rooms/ElBandito](rooms/ElBandito/README.md) |
 
 ## Structure
 
