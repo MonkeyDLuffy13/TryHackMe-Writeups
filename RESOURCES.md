@@ -2,11 +2,6 @@
 
 External references consulted *after* attempting each room on my own.
 
-## Reference walkthrough collections
-
-- **0xb0b — TryHackMe 2026 Writeups** — walkthroughs for the rooms tracked in [TRACKER.md](TRACKER.md):
-  [0xb0b.gitbook.io/writeups/tryhackme/2026](https://0xb0b.gitbook.io/writeups/tryhackme/2026)
-
 ## Technique references
 
 | Resource | What it covers |
