@@ -10,6 +10,8 @@ A collection of TryHackMe room walkthroughs — reconnaissance, exploitation, an
 | El Bandito | WebSocket Smuggling, SSRF, HTTP/2 Desync, Session Hijacking | ✅ Completed | [rooms/ElBandito](rooms/ElBandito/README.md) |
 | FrankesQwen Lab | LLM Security, Local Inference, Refusal Bypass | ✅ Completed | [rooms/FrankesQwen](rooms/FrankesQwen/README.md) |
 
+_Upcoming rooms live in the [solving tracker](TRACKER.md)._
+
 ## Structure
 
 ```
